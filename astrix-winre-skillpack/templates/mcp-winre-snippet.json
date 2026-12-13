@@ -1,0 +1,189 @@
+{
+  "_comment": "FULL WINDOWS RE MCP CONFIG — Sinh tu dong tu templates/mcp_apps_paths.json (tu dong nhan tools_root D:\\MCP-Server-Tool va upstream_root D:\\upstream).",
+  "mcpServers": {
+    "ida-mcp": {
+      "command": "C:\\Users\\Administrator\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--no-dev",
+        "--project",
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\ida-mcp",
+        "ida-mcp",
+        "stdio",
+        "--agent=antigravity"
+      ],
+      "env": {
+        "IDADIR": "C:\\Program Files\\IDA Professional 9.4",
+        "PYTHONUTF8": "1"
+      },
+      "timeoutSeconds": 600
+    },
+    "ida-pro-mcp": {
+      "command": "C:\\Users\\Administrator\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--directory",
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\ida-pro-mcp",
+        "ida-pro-mcp",
+        "--ida-rpc",
+        "http://127.0.0.1:13337"
+      ],
+      "env": {
+        "IDADIR": "C:\\Program Files\\IDA Professional 9.4",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "idalib-mcp": {
+      "command": "C:\\Users\\Administrator\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--directory",
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\ida-pro-mcp",
+        "idalib-mcp"
+      ],
+      "env": {
+        "IDADIR": "C:\\Program Files\\IDA Professional 9.4",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "ghidra-mcp": {
+      "command": "C:\\Users\\Administrator\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--directory",
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\GhidraMCP",
+        "bridge_mcp_ghidra.py",
+        "--ghidra-server",
+        "http://127.0.0.1:8080/"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "ghidra-mcp-extended": {
+      "command": "C:\\Users\\Administrator\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--directory",
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\ghidra-mcp",
+        "bridge-mcp-ghidra",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "GHIDRA_MCP_URL": "http://127.0.0.1:8089",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    },
+    "x64dbg-mcp": {
+      "type": "http",
+      "url": "http://127.0.0.1:9094/",
+      "headers": {
+        "Authorization": "Bearer PASTE_X64DBG_PLUGIN_BEARER_TOKEN_HERE"
+      }
+    },
+    "x32dbg-mcp": {
+      "type": "http",
+      "url": "http://127.0.0.1:9095/",
+      "headers": {
+        "Authorization": "Bearer PASTE_X64DBG_PLUGIN_BEARER_TOKEN_HERE"
+      }
+    },
+    "x64dbg-stdio-mcp": {
+      "command": "C:\\Users\\Administrator\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "args": [
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\x64dbgMCP\\x64dbg.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    "binary-ninja-mcp": {
+      "command": "C:\\Program Files\\nodejs\\npx.CMD",
+      "args": [
+        "-y",
+        "binary-ninja-mcp",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9009"
+      ]
+    },
+    "ILSpy-Mcp": {
+      "command": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\native\\ILSpy-Mcp\\ILSpy.Mcp.exe",
+      "args": [],
+      "env": {
+        "DOTNET_ROLL_FORWARD": "Major"
+      }
+    },
+    "dnspy-mcp": {
+      "command": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\native\\dnspy-mcp\\DnSpyMcpServer.exe",
+      "args": [],
+      "env": {
+        "DOTNET_ROLL_FORWARD": "Major"
+      }
+    },
+    "windbg-mcp": {
+      "command": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\native\\windbg-mcp\\WinDbgMCP.Server.exe",
+      "args": [],
+      "env": {
+        "DOTNET_ROLL_FORWARD": "Major"
+      }
+    },
+    "Frida-MCP": {
+      "command": "C:\\Users\\Administrator\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "args": [
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\Frida-MCP\\cli.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PATH": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\cli;C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\apps\\radare2\\bin;C:/Users/Administrator/.gemini/antigravity/bin;C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\;C:\\Program Files\\Microsoft\\jdk-25.0.5.102-hotspot\\bin;C:\\Program Files\\Microsoft\\jdk-21.0.13.102-hotspot\\bin;C:\\Program Files\\Zulu\\zulu-11-jre\\bin\\;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files (x86)\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\180\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\170\\DTS\\Binn\\;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Program Files (x86)\\cloudflared\\;C:\\Program Files\\nodejs\\;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin;C:\\Users\\Administrator\\.local\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Administrator\\AppData\\Local\\Python\\bin;C:\\Users\\Administrator\\.dotnet\\tools;C:\\Users\\Administrator\\.deno\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Administrator\\.lmstudio\\bin;C:\\Users\\Administrator\\.dotnet\\tools;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Administrator\\AppData\\Roaming\\npm;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Users\\Administrator\\AppData\\Local\\PowerToys\\DSCModules\\;C:\\Users\\Administrator\\AppData\\Local\\PowerToys\\bin\\;C:\\Users\\Administrator\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;"
+      }
+    },
+    "radare2-mcp": {
+      "command": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\native\\radare2-mcp\\r2mcp.exe",
+      "args": [],
+      "env": {
+        "PATH": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\cli;C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\apps\\radare2\\bin;C:/Users/Administrator/.gemini/antigravity/bin;C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\;C:\\Program Files\\Microsoft\\jdk-25.0.5.102-hotspot\\bin;C:\\Program Files\\Microsoft\\jdk-21.0.13.102-hotspot\\bin;C:\\Program Files\\Zulu\\zulu-11-jre\\bin\\;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files (x86)\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\180\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\170\\DTS\\Binn\\;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Program Files (x86)\\cloudflared\\;C:\\Program Files\\nodejs\\;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin;C:\\Users\\Administrator\\.local\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Administrator\\AppData\\Local\\Python\\bin;C:\\Users\\Administrator\\.dotnet\\tools;C:\\Users\\Administrator\\.deno\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Administrator\\.lmstudio\\bin;C:\\Users\\Administrator\\.dotnet\\tools;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Administrator\\AppData\\Roaming\\npm;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Users\\Administrator\\AppData\\Local\\PowerToys\\DSCModules\\;C:\\Users\\Administrator\\AppData\\Local\\PowerToys\\bin\\;C:\\Users\\Administrator\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;"
+      }
+    },
+    "Reversecore_MCP": {
+      "command": "C:\\Users\\Administrator\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "args": [
+        "-m",
+        "reversecore_mcp"
+      ],
+      "env": {
+        "REVERSECORE_PROFILE": "tiered",
+        "REVERSECORE_SCHEMA_PROFILE": "compact",
+        "PYTHONUTF8": "1",
+        "PATH": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\cli;C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\apps\\radare2\\bin;C:/Users/Administrator/.gemini/antigravity/bin;C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\;C:\\Program Files\\Microsoft\\jdk-25.0.5.102-hotspot\\bin;C:\\Program Files\\Microsoft\\jdk-21.0.13.102-hotspot\\bin;C:\\Program Files\\Zulu\\zulu-11-jre\\bin\\;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files (x86)\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\180\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\170\\DTS\\Binn\\;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Program Files (x86)\\cloudflared\\;C:\\Program Files\\nodejs\\;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin;C:\\Users\\Administrator\\.local\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Administrator\\AppData\\Local\\Python\\bin;C:\\Users\\Administrator\\.dotnet\\tools;C:\\Users\\Administrator\\.deno\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Administrator\\.lmstudio\\bin;C:\\Users\\Administrator\\.dotnet\\tools;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Administrator\\AppData\\Roaming\\npm;C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Users\\Administrator\\AppData\\Local\\PowerToys\\DSCModules\\;C:\\Users\\Administrator\\AppData\\Local\\PowerToys\\bin\\;C:\\Users\\Administrator\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;",
+        "PYTHONPATH": "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\Reversecore_MCP"
+      }
+    },
+    "angr-mcp": {
+      "type": "http",
+      "url": "http://127.0.0.1:8766/mcp"
+    },
+    "angr-mcp-headless": {
+      "command": "C:\\Users\\Administrator\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--directory",
+        "C:\\Users\\Administrator\\Downloads\\winre-skillpack-v1.1\\winre-skillpack-v1.1\\astrix-winre-skillpack\\MCP-Server-Tool\\servers\\python\\angr-mcp",
+        "angr-mcp-dev-server"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    "rea": {
+      "command": "C:\\Program Files\\nodejs\\npx.CMD",
+      "args": [
+        "-y",
+        "@morluto/rea-mcp"
+      ]
+    }
+  }
+}

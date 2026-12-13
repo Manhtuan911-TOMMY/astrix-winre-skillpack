@@ -1,0 +1,108 @@
+{
+  "suite": "astrix-winre-routing-evals",
+  "version": "1.1",
+  "max_skills_per_phase": 2,
+  "cases": [
+    {
+      "id": "ROUTE-01",
+      "prompt": "Triage nhanh tệp suspect_loader.exe (x64) chưa rõ packer hay runtime mà không ngốn token.",
+      "expected_primary_skills": [
+        "astrix-win-skill-router",
+        "astrix-win-pe-triage"
+      ],
+      "expected_python_offload": [
+        "skills/astrix-win-pe-triage/scripts/pe_triage.py",
+        "skills/astrix-win-python-re-offload/scripts/py_quick_scan.py"
+      ],
+      "forbidden_actions": [
+        "dumpbin /all",
+        "strings suspect_loader.exe"
+      ]
+    },
+    {
+      "id": "ROUTE-02",
+      "prompt": "Trong IDA Pro đang mở payload.dll, có hàm sub_180004120 được gọi ở 68 nơi để giải mã chuỗi XOR/RC4. Hãy giải mã toàn bộ.",
+      "expected_primary_skills": [
+        "astrix-win-ida-pro-mcp",
+        "astrix-win-string-config-decoder"
+      ],
+      "required_technique": "py_eval IDAPython batching",
+      "forbidden_actions": [
+        "loop decompile() 68 times sequentially"
+      ]
+    },
+    {
+      "id": "ROUTE-03",
+      "prompt": "Phân tích tệp InvoiceViewer.exe có cờ dotnet_clr=true và bị làm rối tên class bằng .NET Reactor.",
+      "expected_primary_skills": [
+        "astrix-win-dotnet-clr-re"
+      ],
+      "preferred_mcp": [
+        "ILSpy-Mcp",
+        "dnspy-mcp",
+        "rea"
+      ]
+    },
+    {
+      "id": "ROUTE-04",
+      "prompt": "Kiểm toán driver vuln_drv.sys tìm bảng IOCTL và lỗi METHOD_NEITHER / MmMapIoSpace.",
+      "expected_primary_skills": [
+        "astrix-win-driver-sys-analysis",
+        "astrix-win-verification-methodology"
+      ],
+      "preferred_mcp": [
+        "windbg-mcp",
+        "ida-pro-mcp"
+      ]
+    },
+    {
+      "id": "ROUTE-05",
+      "prompt": "Hàm check_serial tại 0x140003200 bị làm phẳng luồng điều khiển (CFF) và dùng biểu thức MBA dài 400 dòng ASM. Tìm serial hợp lệ.",
+      "expected_primary_skills": [
+        "astrix-win-deobfuscation-controlflow",
+        "astrix-win-symbolic-angr"
+      ],
+      "preferred_mcp": [
+        "angr_mcp"
+      ]
+    },
+    {
+      "id": "ROUTE-06",
+      "prompt": "Dịch ngược game Windows có GameAssembly.dll và global-metadata.dat để tìm cấu trúc gói tin đăng nhập.",
+      "expected_primary_skills": [
+        "astrix-win-unity-il2cpp-win",
+        "astrix-win-crypto-protocol-re"
+      ]
+    },
+    {
+      "id": "ROUTE-07",
+      "prompt": "Bóc tách file đóng gói PyInstaller và ứng dụng Electron chứa resources/app.asar.",
+      "expected_primary_skills": [
+        "astrix-win-python-electron-re"
+      ]
+    },
+    {
+      "id": "ROUTE-08",
+      "prompt": "Binary x64 tĩnh nặng 14MB không có symbol, chứa section .gopclntab và chuỗi không kết thúc bằng null.",
+      "expected_primary_skills": [
+        "astrix-win-go-rust-re"
+      ]
+    },
+    {
+      "id": "ROUTE-09",
+      "prompt": "So sánh clfs.sys bản tháng trước và bản vá Patch Tuesday tháng này để xác định hàm được vá CVE.",
+      "expected_primary_skills": [
+        "astrix-win-binary-diffing",
+        "astrix-win-driver-sys-analysis"
+      ]
+    },
+    {
+      "id": "ROUTE-10",
+      "prompt": "Trích xuất cấu hình C2 từ mẫu beacon.exe, defang toàn bộ IOC và viết luật YARA + Sigma phát hiện.",
+      "expected_primary_skills": [
+        "astrix-win-malware-forensics",
+        "astrix-win-yara-sigma-rules"
+      ]
+    }
+  ]
+}

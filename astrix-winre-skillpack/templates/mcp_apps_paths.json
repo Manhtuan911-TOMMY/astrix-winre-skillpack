@@ -1,0 +1,169 @@
+{
+  "_huong_dan": "CHUYEN RA O D: 1) Neu chuyen thu muc MCP-Server-Tool sang D:\\MCP-Server-Tool -> chay: .\\connect_mcp.ps1 -SetToolsRoot \"D:\\MCP-Server-Tool\". 2) Neu chuyen thu muc upstream sang D:\\upstream -> chay: .\\connect_mcp.ps1 -SetUpstream \"D:\\upstream\". Tat ca 11 tool (tru IDA Pro) deu nam gon trong MCP-Server-Tool (apps / cli / servers)!",
+  "tools_root": "MCP-Server-Tool",
+  "upstream_root": "upstream",
+  "apps": {
+    "ida_pro": {
+      "title": "IDA Professional 9.x (Cài sẵn trên máy — GUI + idalib + Official Hex-Rays MCP)",
+      "exe_path": "C:\\Program Files\\IDA Professional 9.4\\ida.exe",
+      "idat_path": "C:\\Program Files\\IDA Professional 9.4\\idat.exe",
+      "idalib_activate_script": "C:\\Program Files\\IDA Professional 9.4\\idalib\\python\\py-activate-idalib.py",
+      "mode": "tcp_and_stdio",
+      "host": "127.0.0.1",
+      "gui_plugin_port": 13337,
+      "idalib_port": 8745,
+      "mcp_keys": [
+        "ida-mcp",
+        "ida-pro-mcp",
+        "idalib-mcp"
+      ],
+      "upstream_dir": "upstream/mcp-servers/ida-pro-mcp",
+      "official_upstream_dir": "upstream/mcp-servers/ida-mcp",
+      "how_to_enable_in_app": "Mo IDA Pro -> Edit -> Plugins -> MCP (Ctrl+Alt+M) de mo cong 13337, hoac dung idalib-mcp / ida-mcp headless."
+    },
+    "ghidra": {
+      "title": "Ghidra Portable + GhidraMCP Extension (Port 8080 / 8089)",
+      "exe_path": "<tools_root>\\apps\\ghidra\\ghidraRun.bat",
+      "headless_path": "<tools_root>\\apps\\ghidra\\support\\analyzeHeadless.bat",
+      "mcp_bridge_script": "<tools_root>\\servers\\python\\GhidraMCP\\bridge_mcp_ghidra.py",
+      "mode": "http",
+      "host": "127.0.0.1",
+      "gui_plugin_port": 8080,
+      "alt_plugin_port": 8089,
+      "health_url": "http://127.0.0.1:8080/methods?offset=0&limit=1",
+      "mcp_keys": [
+        "ghidra-mcp",
+        "ghidra-mcp-extended"
+      ],
+      "upstream_dir": "upstream/mcp-servers/GhidraMCP",
+      "how_to_enable_in_app": "Extension GhidraMCP da tai san trong <tools_root>\\apps\\ghidra\\Ghidra\\Extensions. Mo Ghidra -> File -> Configure -> Developer -> tick GhidraMCPPlugin (8080)."
+    },
+    "x64dbg": {
+      "title": "x64dbg / x32dbg Portable + x64dbg-mcp-server Plugin (Port 9094 / 9095)",
+      "exe_path": "<tools_root>\\apps\\x64dbg\\release\\x64\\x64dbg.exe",
+      "x32_exe_path": "<tools_root>\\apps\\x64dbg\\release\\x32\\x32dbg.exe",
+      "mcp_bridge_script": "<tools_root>\\servers\\python\\x64dbgMCP\\x64dbg.py",
+      "mode": "http",
+      "host": "127.0.0.1",
+      "gui_plugin_port": 9094,
+      "alt_plugin_port": 9095,
+      "bearer_token": "PASTE_X64DBG_PLUGIN_BEARER_TOKEN_HERE",
+      "mcp_keys": [
+        "x64dbg-mcp",
+        "x32dbg-mcp",
+        "x64dbg-stdio-mcp"
+      ],
+      "upstream_dir": "upstream/mcp-servers/x64dbg-mcp-server",
+      "how_to_enable_in_app": "Plugin .dp64/.dp32 da chep san vao <tools_root>\\apps\\x64dbg\\release\\x64\\plugins. Mo x64dbg.exe la tu mo cong 9094 (xem Bearer Token trong menu Plugins)."
+    },
+    "binary_ninja": {
+      "title": "Binary Ninja Free + binary_ninja_mcp Plugin (Port 9009)",
+      "exe_path": "<tools_root>\\apps\\BinaryNinja\\binaryninja.exe",
+      "installer_path": "<tools_root>\\apps\\BinaryNinja\\binaryninja_free_win64.exe",
+      "plugin_dir": "<tools_root>\\apps\\BinaryNinja\\plugins\\binary_ninja_mcp",
+      "mode": "http",
+      "host": "127.0.0.1",
+      "gui_plugin_port": 9009,
+      "mcp_keys": [
+        "binary-ninja-mcp"
+      ],
+      "upstream_dir": "upstream/win-debug-engines/binary_ninja_mcp",
+      "how_to_enable_in_app": "Chay bo cai <tools_root>\\apps\\BinaryNinja\\binaryninja_free_win64.exe (hoac mo binaryninja.exe), copy plugin trong <tools_root>\\apps\\BinaryNinja\\plugins\\binary_ninja_mcp vao %APPDATA%\\Binary Ninja\\plugins."
+    },
+    "dnspy": {
+      "title": "dnSpyEx Portable + dnspy-mcp Compiled Server (.NET Win64)",
+      "exe_path": "<tools_root>\\apps\\dnSpy\\dnSpy.exe",
+      "mcp_server_exe": "<tools_root>\\servers\\native\\dnspy-mcp\\DnSpyMcpServer.exe",
+      "mode": "stdio",
+      "mcp_keys": [
+        "dnspy-mcp"
+      ],
+      "upstream_dir": "upstream/dotnet-malware/dnspy-mcp",
+      "csproj_path": "upstream/dotnet-malware/dnspy-mcp/src/DnSpyMcpServer/DnSpyMcpServer.csproj",
+      "how_to_enable_in_app": "Da tai san dnSpy.exe trong <tools_root>\\apps\\dnSpy va build san DnSpyMcpServer.exe trong <tools_root>\\servers\\native\\dnspy-mcp."
+    },
+    "ilspy": {
+      "title": "ILSpy Decompiler Engine + ILSpy-Mcp Compiled Server (.NET Win64)",
+      "exe_path": "<tools_root>\\servers\\native\\ILSpy-Mcp\\ILSpy.Mcp.exe",
+      "mcp_server_exe": "<tools_root>\\servers\\native\\ILSpy-Mcp\\ILSpy.Mcp.exe",
+      "mode": "stdio",
+      "mcp_keys": [
+        "ILSpy-Mcp"
+      ],
+      "upstream_dir": "upstream/dotnet-malware/ILSpy-Mcp",
+      "csproj_path": "upstream/dotnet-malware/ILSpy-Mcp/ILSpy.Mcp.csproj",
+      "how_to_enable_in_app": "Da build san ILSpy.Mcp.exe trong <tools_root>\\servers\\native\\ILSpy-Mcp."
+    },
+    "windbg": {
+      "title": "WinDbg / KDNET Kernel Debug + WinDbgMCP.Server.exe Compiled",
+      "exe_path": "<tools_root>\\servers\\native\\windbg-mcp\\WinDbgMCP.Server.exe",
+      "vmrun_path": "C:\\Program Files (x86)\\VMware\\VMware Workstation\\vmrun.exe",
+      "mode": "stdio",
+      "mcp_keys": [
+        "windbg-mcp"
+      ],
+      "upstream_dir": "upstream/win-debug-engines/windbg-mcp",
+      "csproj_path": "upstream/win-debug-engines/windbg-mcp/src/WinDbgMCP.Server/WinDbgMCP.Server.csproj",
+      "how_to_enable_in_app": "Da build san WinDbgMCP.Server.exe (DbgEng COM truc tiep) trong <tools_root>\\servers\\native\\windbg-mcp."
+    },
+    "radare2": {
+      "title": "Radare2 Portable Win64 + r2mcp Server",
+      "exe_path": "<tools_root>\\apps\\radare2\\bin\\radare2.exe",
+      "r2pm_path": "<tools_root>\\apps\\radare2\\bin\\r2pm.exe",
+      "mcp_server_exe": "<tools_root>\\servers\\native\\radare2-mcp\\r2mcp.exe",
+      "mode": "stdio",
+      "mcp_keys": [
+        "radare2-mcp"
+      ],
+      "upstream_dir": "upstream/win-debug-engines/radare2-mcp",
+      "how_to_enable_in_app": "Da tai san radare2.exe trong <tools_root>\\apps\\radare2\\bin va r2mcp.exe trong <tools_root>\\servers\\native\\radare2-mcp."
+    },
+    "frida": {
+      "title": "Frida CLI + Frida-Server Win64 VM + Frida-MCP (8 Master Tools)",
+      "exe_path": "<tools_root>\\cli\\frida.cmd",
+      "frida_server_vm": "<tools_root>\\cli\\frida-server-windows-x86_64.exe",
+      "entry_script": "<tools_root>\\servers\\python\\Frida-MCP\\cli.py",
+      "mode": "stdio",
+      "host": "127.0.0.1",
+      "remote_vm_port": 27042,
+      "mcp_keys": [
+        "Frida-MCP"
+      ],
+      "upstream_dir": "upstream/win-debug-engines/Frida-MCP",
+      "how_to_enable_in_app": "Da dong goi cli.py trong <tools_root>\\servers\\python\\Frida-MCP, frida.cmd va frida-server-windows-x86_64.exe trong <tools_root>\\cli."
+    },
+    "angr": {
+      "title": "angr Symbolic Solver + angr_mcp Portable Server (Port 8766 / Headless)",
+      "exe_path": "<tools_root>\\servers\\python\\angr-mcp\\run_angr_mcp.cmd",
+      "mode": "http_or_stdio",
+      "host": "127.0.0.1",
+      "gui_plugin_port": 8766,
+      "mcp_keys": [
+        "angr-mcp",
+        "angr-mcp-headless"
+      ],
+      "upstream_dir": "upstream/python-re/angr_mcp",
+      "how_to_enable_in_app": "Da dong goi san angr_mcp va run_angr_mcp.cmd trong <tools_root>\\servers\\python\\angr-mcp."
+    },
+    "reversecore": {
+      "title": "Reversecore_MCP Portable Token-Saver (Tiered Router -94.4% Token)",
+      "exe_path": "<tools_root>\\servers\\python\\Reversecore_MCP\\run_reversecore_mcp.cmd",
+      "mode": "stdio",
+      "mcp_keys": [
+        "Reversecore_MCP"
+      ],
+      "upstream_dir": "upstream/python-re/Reversecore_MCP",
+      "how_to_enable_in_app": "Da dong goi san Reversecore_MCP trong <tools_root>\\servers\\python\\Reversecore_MCP + CLI (diec, capa, floss, rtk) trong <tools_root>\\cli."
+    },
+    "rea": {
+      "title": "REA — Reverse Engineer Anything Portable Launcher (@morluto/rea-mcp)",
+      "exe_path": "<tools_root>\\servers\\native\\rea\\run_rea_mcp.cmd",
+      "mode": "stdio",
+      "mcp_keys": [
+        "rea"
+      ],
+      "upstream_dir": "upstream/rea-ecosystem/rea",
+      "how_to_enable_in_app": "Da tao san run_rea_mcp.cmd trong <tools_root>\\servers\\native\\rea."
+    }
+  }
+}

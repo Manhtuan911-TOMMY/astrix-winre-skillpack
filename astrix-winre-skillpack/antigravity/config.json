@@ -1,0 +1,22 @@
+{
+  "name": "astrix-winre-skillpack",
+  "version": "1.2",
+  "skill_prefix": "astrix-win-",
+  "skill_count": 32,
+  "token_budget": {
+    "gemini_md_max_lines": 160,
+    "skill_md_max_lines": 65,
+    "python_json_max_lines": 40,
+    "lazy_load_max_skills_per_phase": 2,
+    "raw_dump_redirect_threshold_bytes": 5120,
+    "single_file_export_only": true,
+    "skip_auto_report_on_export": true,
+    "chat_export_ack_max_lines": 1
+  },
+  "mcp_profiles": {
+    "REVERSECORE_PROFILE": "tiered",
+    "REVERSECORE_SCHEMA_PROFILE": "compact",
+    "default_detail": "summary",
+    "ida_batch_tool": "py_eval"
+  }
+}

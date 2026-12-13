@@ -1,0 +1,16 @@
+# Ignore heavy upstream clones, portable MCP-Server-Tool bundle, caches, RE databases, dumps, and transient reports
+.upstream/
+upstream/
+MCP-Server-Tool/
+MCP Server Tool/
+.agents/
+.claude/
+.cursor/
+__pycache__/
+*.pyc
+*.idb
+*.i64
+*.bndb
+*.dmp
+*.bak
+reports/last-update-report.md

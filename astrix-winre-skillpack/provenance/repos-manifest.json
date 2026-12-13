@@ -1,0 +1,254 @@
+[
+    {
+        "Group":  "mcp-servers",
+        "Name":  "ghidra-mcp",
+        "Sub":  "upstream/mcp-servers/ghidra-mcp",
+        "Url":  "https://github.com/bethington/ghidra-mcp.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "mcp-servers",
+        "Name":  "GhidraMCP",
+        "Sub":  "upstream/mcp-servers/GhidraMCP",
+        "Url":  "https://github.com/LaurieWired/GhidraMCP.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "mcp-servers",
+        "Name":  "ida-mcp",
+        "Sub":  "upstream/mcp-servers/ida-mcp",
+        "Url":  "https://github.com/HexRaysSA/ida-mcp.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "mcp-servers",
+        "Name":  "ida-pro-mcp",
+        "Sub":  "upstream/mcp-servers/ida-pro-mcp",
+        "Url":  "https://github.com/mrexodia/ida-pro-mcp.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "mcp-servers",
+        "Name":  "x64dbg-mcp-server",
+        "Sub":  "upstream/mcp-servers/x64dbg-mcp-server",
+        "Url":  "https://github.com/duty1g/x64dbg-mcp-server.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "mcp-servers",
+        "Name":  "x64dbgMCP",
+        "Sub":  "upstream/mcp-servers/x64dbgMCP",
+        "Url":  "https://github.com/Wasdubya/x64dbgMCP.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "rea-ecosystem",
+        "Name":  "awesome-reverse-engineering",
+        "Sub":  "upstream/rea-ecosystem/awesome-reverse-engineering",
+        "Url":  "https://github.com/morluto/awesome-reverse-engineering.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "rea-ecosystem",
+        "Name":  "rea",
+        "Sub":  "upstream/rea-ecosystem/rea",
+        "Url":  "https://github.com/morluto/rea.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "rea-ecosystem",
+        "Name":  "REA-Prompts",
+        "Sub":  "upstream/rea-ecosystem/REA-Prompts",
+        "Url":  "https://github.com/JoasASantos/REA-Prompts.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "skills-packs",
+        "Name":  "claude-reverse-engineering-skill",
+        "Sub":  "upstream/skills-packs/claude-reverse-engineering-skill",
+        "Url":  "https://github.com/EncidXVII/claude-reverse-engineering-skill.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "skills-packs",
+        "Name":  "malware-analysis-static",
+        "Sub":  "upstream/skills-packs/malware-analysis-static",
+        "Url":  "https://github.com/guelfoweb/malware-analysis-static.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "skills-packs",
+        "Name":  "reverse-engineerskill",
+        "Sub":  "upstream/skills-packs/reverse-engineerskill",
+        "Url":  "https://github.com/juank115/reverse-engineerskill.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "skills-packs",
+        "Name":  "reverse-skill",
+        "Sub":  "upstream/skills-packs/reverse-skill",
+        "Url":  "https://github.com/zhaoxuya520/reverse-skill.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "skills-packs",
+        "Name":  "trailofbits-skills",
+        "Sub":  "upstream/skills-packs/trailofbits-skills",
+        "Url":  "https://github.com/trailofbits/skills.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "skills-packs",
+        "Name":  "trailofbits-skills-curated",
+        "Sub":  "upstream/skills-packs/trailofbits-skills-curated",
+        "Url":  "https://github.com/trailofbits/skills-curated.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "agy-fast",
+        "Sub":  "upstream/token-saving/agy-fast",
+        "Url":  "https://github.com/INK-Q/agy-fast.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "caveman",
+        "Sub":  "upstream/token-saving/caveman",
+        "Url":  "https://github.com/JuliusBrussee/caveman.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "context-mode",
+        "Sub":  "upstream/token-saving/context-mode",
+        "Url":  "https://github.com/mksglu/context-mode.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "headroom",
+        "Sub":  "upstream/token-saving/headroom",
+        "Url":  "https://github.com/headroomlabs-ai/headroom.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "ponytail",
+        "Sub":  "upstream/token-saving/ponytail",
+        "Url":  "https://github.com/DietrichGebert/ponytail.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "rtk",
+        "Sub":  "upstream/token-saving/rtk",
+        "Url":  "https://github.com/rtk-ai/rtk.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "serena",
+        "Sub":  "upstream/token-saving/serena",
+        "Url":  "https://github.com/oraios/serena.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "token-saving",
+        "Name":  "token-saviour",
+        "Sub":  "upstream/token-saving/token-saviour",
+        "Url":  "https://github.com/vagkaratzas/token-saviour.git",
+        "Role":  "Repo da co san trong workspace"
+    },
+    {
+        "Group":  "Agent Discipline \u0026 Token",
+        "Name":  "Superpowers (obra)",
+        "Sub":  "upstream/agent-discipline/superpowers",
+        "Url":  "https://github.com/obra/superpowers.git",
+        "Role":  "Verification-before-completion, ep Agent chay lenh kiem chung \u0026 doc exit code"
+    },
+    {
+        "Group":  "Agent Discipline \u0026 Token",
+        "Name":  "Anthropic Official Skills",
+        "Sub":  "upstream/agent-discipline/anthropic-skills",
+        "Url":  "https://github.com/anthropics/skills.git",
+        "Role":  "Kho skill chinh chu Anthropic, co skill-creator chuan hoa SKILL.md"
+    },
+    {
+        "Group":  "Windows .NET \u0026 Malware",
+        "Name":  "ILSpy MCP (bivex)",
+        "Sub":  "upstream/dotnet-malware/ILSpy-Mcp",
+        "Url":  "https://github.com/bivex/ILSpy-Mcp.git",
+        "Role":  "MCP .NET 9 (ICSharpCode.Decompiler) decompile .exe/.dll .NET ra C# sach"
+    },
+    {
+        "Group":  "Windows .NET \u0026 Malware",
+        "Name":  "dnSpy MCP (soufianetahiri)",
+        "Sub":  "upstream/dotnet-malware/dnspy-mcp",
+        "Url":  "https://github.com/soufianetahiri/dnspy-mcp.git",
+        "Role":  "MCP cho dnSpy/ILSpy, xuat metadata token TypeDef/MethodDef \u0026 backup truoc patch"
+    },
+    {
+        "Group":  "Windows .NET \u0026 Malware",
+        "Name":  "Agentic Malware Analysis (mrphrazer)",
+        "Sub":  "upstream/dotnet-malware/agentic-malware-analysis",
+        "Url":  "https://github.com/mrphrazer/agentic-malware-analysis.git",
+        "Role":  "Skill orchestrator/planner/reporter + Docker gom diec, capa, floss, yara, r2"
+    },
+    {
+        "Group":  "Windows .NET \u0026 Malware",
+        "Name":  "Mandiant CAPA",
+        "Sub":  "upstream/dotnet-malware/capa",
+        "Url":  "https://github.com/mandiant/capa.git",
+        "Role":  "Engine \u0026 luat FLARE anh xa nang luc PE/.NET/shellcode sang MITRE ATT\u0026CK"
+    },
+    {
+        "Group":  "Win Kernel Debug \u0026 RE",
+        "Name":  "WinDbg MCP (memoryforensics1)",
+        "Sub":  "upstream/win-debug-engines/windbg-mcp",
+        "Url":  "https://github.com/memoryforensics1/windbg-mcp.git",
+        "Role":  "DbgEng COM, KDNET, TTD, Frida + dieu khien VMware Workstation (29 tools)"
+    },
+    {
+        "Group":  "Win Kernel Debug \u0026 RE",
+        "Name":  "Frida MCP (Akhil-Chaturvedi)",
+        "Sub":  "upstream/win-debug-engines/Frida-MCP",
+        "Url":  "https://github.com/Akhil-Chaturvedi/Frida-MCP.git",
+        "Role":  "Hook Windows API, memory scan/patch; gom 93 hanh dong vao 8 master tools"
+    },
+    {
+        "Group":  "Win Kernel Debug \u0026 RE",
+        "Name":  "Binary Ninja MCP (fosdickio)",
+        "Sub":  "upstream/win-debug-engines/binary_ninja_mcp",
+        "Url":  "https://github.com/fosdickio/binary_ninja_mcp.git",
+        "Role":  "MCP cho Binary Ninja: doc HLIL/MLIL, doi ten hang loat, nhieu binary"
+    },
+    {
+        "Group":  "Win Kernel Debug \u0026 RE",
+        "Name":  "Radare2 MCP (radareorg)",
+        "Sub":  "upstream/win-debug-engines/radare2-mcp",
+        "Url":  "https://github.com/radareorg/radare2-mcp.git",
+        "Role":  "MCP chinh chu radare2 thuan C, triage/disasm CLI nhe \u0026 truy van SQL (r2xsql)"
+    },
+    {
+        "Group":  "Python RE Token-Saver",
+        "Url":  "https://github.com/sjkim1127/Reversecore_MCP.git",
+        "Name":  "Reversecore MCP (sjkim1127)",
+        "Sub":  "upstream/python-re/Reversecore_MCP",
+        "Role":  "MCP Python (LIEF/Capstone/r2/YARA/angr), tiered router giam 94.4% token \u0026 summary paging"
+    },
+    {
+        "Group":  "Python RE Token-Saver",
+        "Url":  "https://github.com/ByteLandTechnology/headless-ghidra.git",
+        "Name":  "Headless Ghidra (ByteLandTechnology)",
+        "Sub":  "upstream/python-re/headless-ghidra",
+        "Role":  "Ho 8 skill Ghidra Headless theo pha P0-P4, ghi artifact ra dia chong tran context"
+    },
+    {
+        "Group":  "Python RE Token-Saver",
+        "Url":  "https://github.com/sandbornm/angr_mcp.git",
+        "Name":  "angr MCP (sandbornm)",
+        "Sub":  "upstream/python-re/angr_mcp",
+        "Role":  "MCP Python symbolic execution (angr) giai nhanh logic lam roi \u0026 batch operations"
+    }
+]

@@ -1,0 +1,16 @@
+# Prevent Antigravity IDE from indexing 36 upstream repos and heavy portable binaries in MCP-Server-Tool
+.upstream/
+upstream/
+MCP-Server-Tool/
+MCP Server Tool/
+.agents/
+.claude/
+.cursor/
+__pycache__/
+*.pyc
+*.idb
+*.i64
+*.bndb
+*.dmp
+*.bak
+reports/last-update-report.md

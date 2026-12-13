@@ -1,0 +1,341 @@
+{
+  "name": "astrix-winre-skillpack-upstreams",
+  "version": "1.2",
+  "total_repositories": 36,
+  "groups": {
+    "rea-ecosystem": 3,
+    "skills-packs": 6,
+    "mcp-servers": 6,
+    "token-saving": 8,
+    "agent-discipline": 2,
+    "dotnet-malware": 4,
+    "win-debug-engines": 4,
+    "python-re": 3
+  },
+  "repositories": [
+    {
+      "group": "rea-ecosystem",
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea.git",
+      "local_path": "upstream/rea-ecosystem/rea",
+      "branch": "main",
+      "commit": "a630688",
+      "role": "Engine & MCP dieu phoi RE da nen tang theo chuan bang chung (Native/.NET/Electron)"
+    },
+    {
+      "group": "rea-ecosystem",
+      "repo": "JoasASantos/REA-Prompts",
+      "url": "https://github.com/JoasASantos/REA-Prompts.git",
+      "local_path": "upstream/rea-ecosystem/REA-Prompts",
+      "branch": "main",
+      "commit": "9756618",
+      "role": "Bo prompt chuyen sau phan tich binary native, crypto va giao thuc nhi phan"
+    },
+    {
+      "group": "rea-ecosystem",
+      "repo": "morluto/awesome-reverse-engineering",
+      "url": "https://github.com/morluto/awesome-reverse-engineering.git",
+      "local_path": "upstream/rea-ecosystem/awesome-reverse-engineering",
+      "branch": "main",
+      "commit": "785ac4d",
+      "role": "Danh muc cong cu, emulator va case study dich nguoc bang AI"
+    },
+    {
+      "group": "skills-packs",
+      "repo": "zhaoxuya520/reverse-skill",
+      "url": "https://github.com/zhaoxuya520/reverse-skill.git",
+      "local_path": "upstream/skills-packs/reverse-skill",
+      "branch": "main",
+      "commit": "b972ad0",
+      "role": "Bo dinh tuyen MASTER-ROUTING phan loai PE, packer, VM va Unity IL2CPP"
+    },
+    {
+      "group": "skills-packs",
+      "repo": "EncidXVII/claude-reverse-engineering-skill",
+      "url": "https://github.com/EncidXVII/claude-reverse-engineering-skill.git",
+      "local_path": "upstream/skills-packs/claude-reverse-engineering-skill",
+      "branch": "main",
+      "commit": "c80130d",
+      "role": "Triage PE/CLR, 14 playbook Progressive Disclosure va chong Prompt Injection"
+    },
+    {
+      "group": "skills-packs",
+      "repo": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills.git",
+      "local_path": "upstream/skills-packs/trailofbits-skills",
+      "branch": "main",
+      "commit": "c8b8821",
+      "role": "Audit context, YARA authoring, binary diffing va kiem chung ky thuat"
+    },
+    {
+      "group": "skills-packs",
+      "repo": "trailofbits/skills-curated",
+      "url": "https://github.com/trailofbits/skills-curated.git",
+      "local_path": "upstream/skills-packs/trailofbits-skills-curated",
+      "branch": "main",
+      "commit": "6d05be4",
+      "role": "Skill curated cho Ghidra Headless va phan tich tinh tu dong"
+    },
+    {
+      "group": "skills-packs",
+      "repo": "juank115/reverse-engineerskill",
+      "url": "https://github.com/juank115/reverse-engineerskill.git",
+      "local_path": "upstream/skills-packs/reverse-engineerskill",
+      "branch": "main",
+      "commit": "b5223e4",
+      "role": "Pipeline RE 6 pha tu triage tinh toi IOC, Sysinternals va MITRE ATT&CK"
+    },
+    {
+      "group": "skills-packs",
+      "repo": "guelfoweb/malware-analysis-static",
+      "url": "https://github.com/guelfoweb/malware-analysis-static.git",
+      "local_path": "upstream/skills-packs/malware-analysis-static",
+      "branch": "main",
+      "commit": "6eba45b",
+      "role": "Phan tich tinh Windows PE/DLL/SYS/.NET, luu trang thai AGENTS.md & REPORT.md"
+    },
+    {
+      "group": "mcp-servers",
+      "repo": "HexRaysSA/ida-mcp",
+      "url": "https://github.com/HexRaysSA/ida-mcp.git",
+      "local_path": "upstream/mcp-servers/ida-mcp",
+      "branch": "main",
+      "commit": "70c62ef",
+      "role": "MCP chinh chu Hex-Rays truy van symbol, prototype, Xrefs va pseudocode"
+    },
+    {
+      "group": "mcp-servers",
+      "repo": "mrexodia/ida-pro-mcp",
+      "url": "https://github.com/mrexodia/ida-pro-mcp.git",
+      "local_path": "upstream/mcp-servers/ida-pro-mcp",
+      "branch": "main",
+      "commit": "127f4da",
+      "role": "MCP IDA Pro ho tro py_eval IDAPython batching, idalib-mcp va struct sync"
+    },
+    {
+      "group": "mcp-servers",
+      "repo": "LaurieWired/GhidraMCP",
+      "url": "https://github.com/LaurieWired/GhidraMCP.git",
+      "local_path": "upstream/mcp-servers/GhidraMCP",
+      "branch": "main",
+      "commit": "1e98025",
+      "role": "Bridge MCP ket noi Ghidra GUI decompile, doi ten ham va liet ke Xrefs"
+    },
+    {
+      "group": "mcp-servers",
+      "repo": "bethington/ghidra-mcp",
+      "url": "https://github.com/bethington/ghidra-mcp.git",
+      "local_path": "upstream/mcp-servers/ghidra-mcp",
+      "branch": "dev",
+      "commit": "186afbc",
+      "role": "Ghidra MCP mo rong 200+ tools, CFG export va binary diffing"
+    },
+    {
+      "group": "mcp-servers",
+      "repo": "duty1g/x64dbg-mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server.git",
+      "local_path": "upstream/mcp-servers/x64dbg-mcp-server",
+      "branch": "main",
+      "commit": "cdca5f0",
+      "role": "MCP x64dbg viet bang Zig ho tro DetectOEP, DumpModule va hardware BP"
+    },
+    {
+      "group": "mcp-servers",
+      "repo": "Wasdubya/x64dbgMCP",
+      "url": "https://github.com/Wasdubya/x64dbgMCP.git",
+      "local_path": "upstream/mcp-servers/x64dbgMCP",
+      "branch": "main",
+      "commit": "e7474e5",
+      "role": "Plugin MCP dieu khien stepping, memory dump va thanh ghi x64dbg/x32dbg"
+    },
+    {
+      "group": "token-saving",
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman.git",
+      "local_path": "upstream/token-saving/caveman",
+      "branch": "main",
+      "commit": "c5fea1e",
+      "role": "Nen van phong dau ra mat do cao (-65% token) giu nguyen 100% du lieu ky thuat"
+    },
+    {
+      "group": "token-saving",
+      "repo": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk.git",
+      "local_path": "upstream/token-saving/rtk",
+      "branch": "develop",
+      "commit": "771733e",
+      "role": "Rust Token Killer nen stdout CLI/shell (-60% den -90% token)"
+    },
+    {
+      "group": "token-saving",
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode.git",
+      "local_path": "upstream/token-saving/context-mode",
+      "branch": "main",
+      "commit": "46924fa",
+      "role": "MCP sandbox + SQLite FTS5 giu dump lon ngoai cua so ngu canh (-99%)"
+    },
+    {
+      "group": "token-saving",
+      "repo": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom.git",
+      "local_path": "upstream/token-saving/headroom",
+      "branch": "main",
+      "commit": "b3efcc9",
+      "role": "Nen JSON, log va tool response lon (-60% den -95% token)"
+    },
+    {
+      "group": "token-saving",
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail.git",
+      "local_path": "upstream/token-saving/ponytail",
+      "branch": "main",
+      "commit": "14f133a",
+      "role": "Quy tac sinh ma/script Python toi gian (-45% output token)"
+    },
+    {
+      "group": "token-saving",
+      "repo": "oraios/serena",
+      "url": "https://github.com/oraios/serena.git",
+      "local_path": "upstream/token-saving/serena",
+      "branch": "main",
+      "commit": "1ec1a71",
+      "role": "Truy van ma nguon theo symbol LSP thay vi doc toan bo tep (-66%)"
+    },
+    {
+      "group": "token-saving",
+      "repo": "vagkaratzas/token-saviour",
+      "url": "https://github.com/vagkaratzas/token-saviour.git",
+      "local_path": "upstream/token-saving/token-saviour",
+      "branch": "main",
+      "commit": "8fe77b7",
+      "role": "Bo dinh tuyen 4 tang tiet kiem token: serena -> rtk -> caveman -> ponytail"
+    },
+    {
+      "group": "token-saving",
+      "repo": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast.git",
+      "local_path": "upstream/token-saving/agy-fast",
+      "branch": "main",
+      "commit": "190a352",
+      "role": "Toi uu luot goi tool song song cho Antigravity (-34% turns)"
+    },
+    {
+      "group": "agent-discipline",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers.git",
+      "local_path": "upstream/agent-discipline/superpowers",
+      "branch": "main",
+      "commit": "22f0b46",
+      "role": "Ky luat verification-before-completion bat buoc chay lenh va doc exit code"
+    },
+    {
+      "group": "agent-discipline",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills.git",
+      "local_path": "upstream/agent-discipline/anthropic-skills",
+      "branch": "main",
+      "commit": "c82f95b",
+      "role": "Chuan thiet ke SKILL.md gon nhe va progressive disclosure"
+    },
+    {
+      "group": "dotnet-malware",
+      "repo": "bivex/ILSpy-Mcp",
+      "url": "https://github.com/bivex/ILSpy-Mcp.git",
+      "local_path": "upstream/dotnet-malware/ILSpy-Mcp",
+      "branch": "main",
+      "commit": "58b01c1",
+      "role": "MCP ICSharpCode.Decompiler xuat ma C# sach theo Type/Method"
+    },
+    {
+      "group": "dotnet-malware",
+      "repo": "soufianetahiri/dnspy-mcp",
+      "url": "https://github.com/soufianetahiri/dnspy-mcp.git",
+      "local_path": "upstream/dotnet-malware/dnspy-mcp",
+      "branch": "master",
+      "commit": "9deae6d",
+      "role": "MCP dnSpy/ILSpy doc Metadata Token (TypeDef/MethodDef) va IL body"
+    },
+    {
+      "group": "dotnet-malware",
+      "repo": "mrphrazer/agentic-malware-analysis",
+      "url": "https://github.com/mrphrazer/agentic-malware-analysis.git",
+      "local_path": "upstream/dotnet-malware/agentic-malware-analysis",
+      "branch": "main",
+      "commit": "fa1f51b",
+      "role": "Quy trinh dieu tra ma doc da pha ket hop diec, capa, floss, yara, r2"
+    },
+    {
+      "group": "dotnet-malware",
+      "repo": "mandiant/capa",
+      "url": "https://github.com/mandiant/capa.git",
+      "local_path": "upstream/dotnet-malware/capa",
+      "branch": "master",
+      "commit": "4ce4cbd",
+      "role": "Engine FLARE anh xa hanh vi PE/.NET/shellcode sang MITRE ATT&CK"
+    },
+    {
+      "group": "win-debug-engines",
+      "repo": "memoryforensics1/windbg-mcp",
+      "url": "https://github.com/memoryforensics1/windbg-mcp.git",
+      "local_path": "upstream/win-debug-engines/windbg-mcp",
+      "branch": "main",
+      "commit": "4c1d595",
+      "role": "MCP WinDbg/KDNET/TTD phan tich driver .sys, crash dump va VMware snapshot"
+    },
+    {
+      "group": "win-debug-engines",
+      "repo": "Akhil-Chaturvedi/Frida-MCP",
+      "url": "https://github.com/Akhil-Chaturvedi/Frida-MCP.git",
+      "local_path": "upstream/win-debug-engines/Frida-MCP",
+      "branch": "main",
+      "commit": "79fb6b9",
+      "role": "MCP Frida hook Win32/NTAPI, Interceptor/Stalker va memory scan runtime"
+    },
+    {
+      "group": "win-debug-engines",
+      "repo": "fosdickio/binary_ninja_mcp",
+      "url": "https://github.com/fosdickio/binary_ninja_mcp.git",
+      "local_path": "upstream/win-debug-engines/binary_ninja_mcp",
+      "branch": "main",
+      "commit": "8c5134e",
+      "role": "MCP Binary Ninja truy van HLIL/MLIL/SSA va doi ten symbol hang loat"
+    },
+    {
+      "group": "win-debug-engines",
+      "repo": "radareorg/radare2-mcp",
+      "url": "https://github.com/radareorg/radare2-mcp.git",
+      "local_path": "upstream/win-debug-engines/radare2-mcp",
+      "branch": "main",
+      "commit": "07462fc",
+      "role": "MCP radare2 triage nhanh, disasm cuc bo va truy van r2"
+    },
+    {
+      "group": "python-re",
+      "repo": "sjkim1127/Reversecore_MCP",
+      "url": "https://github.com/sjkim1127/Reversecore_MCP.git",
+      "local_path": "upstream/python-re/Reversecore_MCP",
+      "branch": "main",
+      "commit": "e81501a",
+      "role": "MCP Python (LIEF/Capstone/YARA/angr/IL2CPP) profile tiered giam 94.4% token"
+    },
+    {
+      "group": "python-re",
+      "repo": "ByteLandTechnology/headless-ghidra",
+      "url": "https://github.com/ByteLandTechnology/headless-ghidra.git",
+      "local_path": "upstream/python-re/headless-ghidra",
+      "branch": "main",
+      "commit": "9beaf6c",
+      "role": "Pipeline Ghidra Headless P0-P4 xuat artifact ra dia tranh tran context"
+    },
+    {
+      "group": "python-re",
+      "repo": "sandbornm/angr_mcp",
+      "url": "https://github.com/sandbornm/angr_mcp.git",
+      "local_path": "upstream/python-re/angr_mcp",
+      "branch": "main",
+      "commit": "6c39841",
+      "role": "MCP Symbolic Execution bang angr giai dieu kien nhanh roi va MBA"
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "name": "astrix-winre-skillpack",
+  "version": "1.2",
+  "skill_prefix": "astrix-win-",
+  "skill_count": 32,
+  "upstream_count": 36,
+  "platform": "Windows 11 (PE32/PE32+, x86/x64, .NET, Go, Rust, Python, Electron, Unity IL2CPP, Kernel .sys)",
+  "architecture": "Astrix Standard + Python-First Offloading + Auto-Versioning",
+  "skills": [
+    {
+      "id": 1,
+      "name": "astrix-win-skill-router",
+      "category": "orchestration",
+      "short_role": "Định tuyến trung tâm phân loại PE (.exe/.dll/.sys), runtime/packer và ghép chuỗi skill",
+      "description": "Bộ định tuyến trung tâm phân loại tệp nhị phân Windows (.exe/.dll/.sys), xác định runtime/packer và ghép luồng skill tối ưu.",
+      "path": "skills/astrix-win-skill-router/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "morluto/rea",
+        "zhaoxuya520/reverse-skill",
+        "EncidXVII/claude-reverse-engineering-skill"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "astrix-win-token-saviour",
+      "category": "context-efficiency",
+      "short_role": "Điều phối 4 tầng tiết kiệm token (context-mode/serena → rtk → caveman → ponytail + Python offload)",
+      "description": "Điều phối 4 tầng tiết kiệm token cho tác vụ RE Windows kết hợp context-mode, serena, rtk, caveman, ponytail, agy-fast và Python offloading.",
+      "path": "skills/astrix-win-token-saviour/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "vagkaratzas/token-saviour",
+        "mksglu/context-mode",
+        "rtk-ai/rtk",
+        "oraios/serena",
+        "INK-Q/agy-fast"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "astrix-win-token-optimization",
+      "category": "context-efficiency",
+      "short_role": "Nén nhật ký điều tra & câu trả lời mật độ cao (caveman/headroom), giữ 100% VA/RVA và CLI",
+      "description": "Nén ghi chú phiên dịch ngược, JSON tool output và báo cáo kỹ thuật theo phong cách mật độ cao caveman/headroom.",
+      "path": "skills/astrix-win-token-optimization/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "JuliusBrussee/caveman",
+        "headroomlabs-ai/headroom",
+        "DietrichGebert/ponytail"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "astrix-win-progressive-disclosure",
+      "category": "context-efficiency",
+      "short_role": "Cắt lát bài toán RE lớn theo chặng (Triage → Unpack → Map → Decode → Verify) và lưu AGENTS.md",
+      "description": "Chia nhỏ chiến dịch dịch ngược binary lớn (>5MB, multi-DLL, multi-stage loader) thành các chặng độc lập lưu trạng thái vào AGENTS.md.",
+      "path": "skills/astrix-win-progressive-disclosure/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "EncidXVII/claude-reverse-engineering-skill",
+        "guelfoweb/malware-analysis-static",
+        "anthropics/skills"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "astrix-win-pe-triage",
+      "category": "pe-triage",
+      "short_role": "Phân tích PE32/PE32+, Rich Header, Entropy, IAT/EAT, TLS Callbacks, CLR, Overlay (pe_triage.py + diec)",
+      "description": "Phân tích cấu trúc PE32/PE32+ chuyên sâu bằng scripts/pe_triage.py và Detect It Easy (diec) trước khi mở disassembler.",
+      "path": "skills/astrix-win-pe-triage/SKILL.md",
+      "scripts": [
+        "skills/astrix-win-pe-triage/scripts/pe_triage.py"
+      ],
+      "upstreams": [
+        "EncidXVII/claude-reverse-engineering-skill",
+        "juank115/reverse-engineerskill",
+        "guelfoweb/malware-analysis-static"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "astrix-win-x86-x64-abi",
+      "category": "windows-internals",
+      "short_role": "Calling conventions x86 vs x64 (RCX/RDX/R8/R9, shadow space), .pdata, TEB/PEB, SEH/VEH, NTAPI",
+      "description": "Chuẩn hóa đọc hợp ngữ x86/x64 Windows ABI, shadow space, UNWIND_INFO, cấu trúc TEB/PEB, SEH/VEH và syscall NTAPI.",
+      "path": "skills/astrix-win-x86-x64-abi/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "EncidXVII/claude-reverse-engineering-skill",
+        "JoasASantos/REA-Prompts",
+        "HexRaysSA/ida-mcp"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "astrix-win-dll-com-internals",
+      "category": "windows-internals",
+      "short_role": "DllMain & Loader Lock, Export/Ordinal/Forwarder, RTTI/vtable C++, COM (CLSID/IID) và RPC",
+      "description": "Dịch ngược chuyên sâu thư viện .dll, DllMain, DLL Proxying/Forwarding, C++ RTTI/vtable, đối tượng COM và giao diện RPC.",
+      "path": "skills/astrix-win-dll-com-internals/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "guelfoweb/malware-analysis-static",
+        "JoasASantos/REA-Prompts",
+        "mrexodia/ida-pro-mcp"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "astrix-win-driver-sys-analysis",
+      "category": "windows-internals",
+      "short_role": "Kernel Driver .sys, DriverEntry, IRP_MJ_*, giải mã IOCTL, WDM/WDF/Minifilter (+ windbg-mcp)",
+      "description": "Phân tích tĩnh và kiểm toán Windows Kernel Driver (.sys): DriverEntry, IRP dispatch, giải mã IOCTL, WDM/KMDF/Minifilter và WinDbg.",
+      "path": "skills/astrix-win-driver-sys-analysis/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "guelfoweb/malware-analysis-static",
+        "zhaoxuya520/reverse-skill",
+        "memoryforensics1/windbg-mcp"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "astrix-win-packer-unpacking",
+      "category": "deobfuscation",
+      "short_role": "Nhận diện & unpack UPX/ASPack/NSIS/SFX/custom stub, tìm OEP, dump & dựng lại IAT (Scylla/PE-sieve)",
+      "description": "Bóc tách lớp đóng gói/crypter (UPX, ASPack, NSIS/Inno/SFX, custom stub), xác định OEP, dump memory image sạch và tái tạo IAT.",
+      "path": "skills/astrix-win-packer-unpacking/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "duty1g/x64dbg-mcp-server",
+        "guelfoweb/malware-analysis-static",
+        "zhaoxuya520/reverse-skill"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "astrix-win-deobfuscation-controlflow",
+      "category": "deobfuscation",
+      "short_role": "Gỡ rối CFF, Opaque Predicates, Dead Code, Indirect Jumps, MBA bằng IDAPython/Microcode/angr",
+      "description": "Gỡ rối Control Flow Flattening (CFF), Opaque Predicates, Dead Code, Indirect Jumps và biểu thức MBA trong binary Windows.",
+      "path": "skills/astrix-win-deobfuscation-controlflow/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "mrexodia/ida-pro-mcp",
+        "zhaoxuya520/reverse-skill",
+        "sandbornm/angr_mcp"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "astrix-win-string-config-decoder",
+      "category": "decoding",
+      "short_role": "Giải mã stack strings, XOR/RC4/AES/Base64, Dynamic API Hashing (ROR13/CRC32/DJB2/FNV-1a) + api_hash_lookup.py",
+      "description": "Giải mã từ gốc chuỗi ẩn, stack strings, cấu hình tĩnh và Dynamic API Hashing bằng FLOSS, api_hash_lookup.py và script Python độc lập.",
+      "path": "skills/astrix-win-string-config-decoder/SKILL.md",
+      "scripts": [
+        "skills/astrix-win-string-config-decoder/scripts/api_hash_lookup.py"
+      ],
+      "upstreams": [
+        "guelfoweb/malware-analysis-static",
+        "JoasASantos/REA-Prompts",
+        "mrexodia/ida-pro-mcp"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "astrix-win-crypto-protocol-re",
+      "category": "decoding",
+      "short_role": "Nhận diện S-Box/IV/KDF, CNG/BCrypt/CryptoAPI, khung gói tin (TLV/Protobuf/MsgPack) và nén (LZNT1/Zlib/Zstd)",
+      "description": "Nhận diện và tái tạo thuật toán mật mã, Windows CNG/CryptoAPI, luồng nén và giao thức nhị phân tùy chỉnh.",
+      "path": "skills/astrix-win-crypto-protocol-re/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "JoasASantos/REA-Prompts",
+        "trailofbits/skills",
+        "sjkim1127/Reversecore_MCP"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "astrix-win-vm-virtualized-analysis",
+      "category": "deobfuscation",
+      "short_role": "Phân tích bytecode VM / protector: VM entry, dispatcher, handler table và API boundary tracing",
+      "description": "Chiến lược phân tích binary có vùng mã ảo hóa (custom bytecode VM hoặc commercial protector như VMProtect/Themida).",
+      "path": "skills/astrix-win-vm-virtualized-analysis/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "zhaoxuya520/reverse-skill",
+        "mrexodia/ida-pro-mcp",
+        "Akhil-Chaturvedi/Frida-MCP"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "astrix-win-ida-pro-mcp",
+      "category": "native-re",
+      "short_role": "IDA Pro (.idb/.i64), Hex-Rays, ida-mcp/ida-pro-mcp, ưu tiên py_eval IDAPython batching",
+      "description": "Vận hành IDA Pro, Hex-Rays Decompiler và ida-pro-mcp với kỷ luật py_eval IDAPython batching để tiết kiệm 80-90% token.",
+      "path": "skills/astrix-win-ida-pro-mcp/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "HexRaysSA/ida-mcp",
+        "mrexodia/ida-pro-mcp",
+        "fosdickio/binary_ninja_mcp"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "astrix-win-ghidra-headless",
+      "category": "native-re",
+      "short_role": "Ghidra Headless P0–P4 (headless-ghidra, analyzeHeadless), PyGhidra/GhidraMCP xuất artifact ra đĩa",
+      "description": "Tự động hóa dịch ngược không cần GUI bằng Ghidra Headless theo pha P0-P4, PyGhidra và GhidraMCP ghi artifact ra đĩa.",
+      "path": "skills/astrix-win-ghidra-headless/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "ByteLandTechnology/headless-ghidra",
+        "LaurieWired/GhidraMCP",
+        "bethington/ghidra-mcp",
+        "trailofbits/skills-curated"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "astrix-win-binary-diffing",
+      "category": "native-re",
+      "short_role": "So sánh 2 build .exe/.dll/.sys bằng BinDiff/Diaphora/ghidra-mcp để cô lập hàm thay đổi",
+      "description": "So sánh đối chiếu hai phiên bản tệp nhị phân Windows (.exe/.dll/.sys) để tìm bản vá bảo mật, tính năng mới hoặc biến thể mã độc.",
+      "path": "skills/astrix-win-binary-diffing/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "bethington/ghidra-mcp",
+        "trailofbits/skills",
+        "morluto/rea"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "astrix-win-dotnet-clr-re",
+      "category": "runtime-re",
+      "short_role": ".NET/C#/VB.NET, Metadata Tables, ILSpy-Mcp/dnspy-mcp, gỡ rối (de4dot/NetReactorSlayer), P/Invoke, NativeAOT",
+      "description": "Dịch ngược toàn diện ứng dụng .NET CLR, C#/VB.NET, gỡ làm rối assembly, phân tích P/Invoke và ReadyToRun/NativeAOT.",
+      "path": "skills/astrix-win-dotnet-clr-re/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "bivex/ILSpy-Mcp",
+        "soufianetahiri/dnspy-mcp",
+        "guelfoweb/malware-analysis-static",
+        "morluto/rea"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "astrix-win-go-rust-re",
+      "category": "runtime-re",
+      "short_role": "Go (pclntab, Go ABI, non-null strings) và Rust (demangle, Option/Result/Vec, async/tokio)",
+      "description": "Dịch ngược tệp nhị phân Windows biên dịch từ Go (pclntab, Go register ABI) và Rust (demangling, monomorphized types, tokio).",
+      "path": "skills/astrix-win-go-rust-re/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "EncidXVII/claude-reverse-engineering-skill",
+        "morluto/rea",
+        "sjkim1127/Reversecore_MCP"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "astrix-win-python-electron-re",
+      "category": "runtime-re",
+      "short_role": "PyInstaller (pyinstxtractor, .pyc), Nuitka/Cython, Electron (app.asar, JS/WebPack, bytenode)",
+      "description": "Bóc tách từ gốc ứng dụng đóng gói Windows: PyInstaller, cx_Freeze, Nuitka, Electron (app.asar) và V8 bytecode (bytenode).",
+      "path": "skills/astrix-win-python-electron-re/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "morluto/rea",
+        "EncidXVII/claude-reverse-engineering-skill"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "astrix-win-unity-il2cpp-win",
+      "category": "runtime-re",
+      "short_role": "Unity Windows (GameAssembly.dll + global-metadata.dat), khôi phục struct/method (+ Reversecore_MCP IL2CPP)",
+      "description": "Dịch ngược ứng dụng và game Unity trên Windows (Mono & IL2CPP): kết hợp GameAssembly.dll với global-metadata.dat.",
+      "path": "skills/astrix-win-unity-il2cpp-win/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "zhaoxuya520/reverse-skill",
+        "mrexodia/ida-pro-mcp",
+        "sjkim1127/Reversecore_MCP",
+        "morluto/rea"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "astrix-win-x64dbg-debugging",
+      "category": "dynamic-analysis",
+      "short_role": "Gỡ lỗi động trong VM cô lập với x64dbg/x64dbg-mcp (DetectOEP, DumpModule, HW BP) + windbg-mcp",
+      "description": "Gỡ lỗi động có kiểm soát trong VM Windows cô lập bằng x64dbg-mcp và windbg-mcp để bắt khóa runtime, OEP và vùng nhớ giải mã.",
+      "path": "skills/astrix-win-x64dbg-debugging/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "duty1g/x64dbg-mcp-server",
+        "Wasdubya/x64dbgMCP",
+        "memoryforensics1/windbg-mcp"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "astrix-win-frida-win-trace",
+      "category": "dynamic-analysis",
+      "short_role": "Hook runtime Windows VM bằng Frida-MCP (Interceptor, Stalker) ghi buffer WinHTTP/BCrypt/NTAPI",
+      "description": "Quan sát hành vi runtime và bắt dữ liệu rõ trước mã hóa/sau giải mã trong VM Windows bằng Frida và Frida-MCP.",
+      "path": "skills/astrix-win-frida-win-trace/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "Akhil-Chaturvedi/Frida-MCP",
+        "juank115/reverse-engineerskill",
+        "zhaoxuya520/reverse-skill"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "astrix-win-cpu-emulation",
+      "category": "dynamic-analysis",
+      "short_role": "Giả lập an toàn hàm giải mã/stub x86/x64 không chạy file thật bằng Unicorn, Qiling, Speakeasy",
+      "description": "Giả lập cục bộ và an toàn từng hàm giải mã, shellcode hoặc unpacker stub Windows bằng Unicorn Engine, Qiling hoặc Speakeasy.",
+      "path": "skills/astrix-win-cpu-emulation/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "guelfoweb/malware-analysis-static",
+        "morluto/awesome-reverse-engineering",
+        "sjkim1127/Reversecore_MCP"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "astrix-win-sysinternals-procmon",
+      "category": "dynamic-analysis",
+      "short_role": "Giám sát hành vi trong lab VM bằng Sysinternals (ProcMon, Process Explorer, TCPView, API Monitor)",
+      "description": "Lập hồ sơ hành vi cấp hệ điều hành trong VM Windows cô lập bằng bộ công cụ Sysinternals (ProcMon, Autoruns, TCPView).",
+      "path": "skills/astrix-win-sysinternals-procmon/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "juank115/reverse-engineerskill",
+        "mrphrazer/agentic-malware-analysis"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "astrix-win-malware-forensics",
+      "category": "malware-forensics",
+      "short_role": "Phân tích tĩnh/hành vi mã độc Windows (agentic-malware-analysis, CAPA, FLOSS), trích C2 & defang IOCs",
+      "description": "Điều tra phòng thủ mã độc Windows: ánh xạ MITRE ATT&CK bằng CAPA, giải trích cấu hình C2 và chuẩn hóa danh sách IOCs đã defang.",
+      "path": "skills/astrix-win-malware-forensics/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "mrphrazer/agentic-malware-analysis",
+        "mandiant/capa",
+        "guelfoweb/malware-analysis-static",
+        "trailofbits/skills"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "astrix-win-yara-sigma-rules",
+      "category": "malware-forensics",
+      "short_role": "Viết luật YARA theo opcode/hằng số/Imphash/Rich Header và luật Sigma/Sysmon phòng thủ",
+      "description": "Thiết kế luật phát hiện phòng thủ chất lượng cao cho Windows: luật YARA bền vững theo opcode/cấu trúc và luật Sigma/Sysmon.",
+      "path": "skills/astrix-win-yara-sigma-rules/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "trailofbits/skills",
+        "guelfoweb/malware-analysis-static",
+        "mandiant/capa"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "astrix-win-evidence-review",
+      "category": "verification-and-quality",
+      "short_role": "Thẩm định đồ thị bằng chứng (SHA-256 → RVA/VA → Tool Output → Kết luận), tách Observed/Inferred/Unknown",
+      "description": "Thẩm định độc lập chuỗi bằng chứng dịch ngược từ SHA-256 mẫu gốc tới địa chỉ RVA/VA, output công cụ và kết luận kỹ thuật.",
+      "path": "skills/astrix-win-evidence-review/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "morluto/rea",
+        "trailofbits/skills",
+        "obra/superpowers"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "astrix-win-verification-methodology",
+      "category": "verification-and-quality",
+      "short_role": "Đối chiếu nguồn chuẩn Tier-1 (Microsoft Win32/WDK Docs, PE/COFF Spec, Intel SDM)",
+      "description": "Kiểm chứng hằng số bitmask, chữ ký Win32/NTAPI, mã lỗi NTSTATUS, IOCTL và offset struct theo nguồn Tier-1 thay vì trí nhớ LLM.",
+      "path": "skills/astrix-win-verification-methodology/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "trailofbits/skills",
+        "EncidXVII/claude-reverse-engineering-skill"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "astrix-win-verification-before-completion",
+      "category": "verification-and-quality",
+      "short_role": "Bắt buộc chạy script giải mã/kiểm thử thực tế trên binary và đọc exit code trước khi chốt kết quả",
+      "description": "Thực thi quy tắc sắt Bằng chứng trước - Kết luận sau: chạy thực tế mọi script giải mã/kiểm thử và kiểm tra exit code trước khi báo hoàn thành.",
+      "path": "skills/astrix-win-verification-before-completion/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "obra/superpowers",
+        "morluto/rea",
+        "trailofbits/skills"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "astrix-win-technical-reporting",
+      "category": "reporting",
+      "short_role": "Chỉ xuất 1 file duy nhất (không báo cáo thừa khi xuất file); chỉ xuất báo cáo gọn 1 file khi yêu cầu + caveman",
+      "description": "Xuất duy nhất 1 file kết quả không sinh báo cáo thừa; chỉ xuất báo cáo gọn 1 file khi được yêu cầu tường minh, kết hợp chống ngốn token.",
+      "path": "skills/astrix-win-technical-reporting/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "guelfoweb/malware-analysis-static",
+        "juank115/reverse-engineerskill",
+        "morluto/rea",
+        "JuliusBrussee/caveman",
+        "DietrichGebert/ponytail"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "astrix-win-python-re-offload",
+      "category": "python-re",
+      "short_role": "Quét hằng số crypto, giải mã hàng loạt và điều phối Reversecore_MCP (--tiered, summary) + py_quick_scan.py",
+      "description": "Giảm 80-94% token bằng cách đẩy quét tĩnh, nhận diện hằng số mật mã, tháo lắp cục bộ và giải mã hàng loạt sang Python và Reversecore_MCP.",
+      "path": "skills/astrix-win-python-re-offload/SKILL.md",
+      "scripts": [
+        "skills/astrix-win-python-re-offload/scripts/py_quick_scan.py"
+      ],
+      "upstreams": [
+        "sjkim1127/Reversecore_MCP",
+        "DietrichGebert/ponytail",
+        "mksglu/context-mode"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "astrix-win-symbolic-angr",
+      "category": "python-re",
+      "short_role": "Symbolic Execution & giải ràng buộc tự động bằng angr / angr_mcp cho nhánh check key rối và MBA",
+      "description": "Thực thi ký hiệu (Symbolic Execution) và giải ràng buộc Z3/angr qua script Python hoặc angr_mcp để giải điều kiện nhánh phức tạp.",
+      "path": "skills/astrix-win-symbolic-angr/SKILL.md",
+      "scripts": [],
+      "upstreams": [
+        "sandbornm/angr_mcp",
+        "sjkim1127/Reversecore_MCP",
+        "zhaoxuya520/reverse-skill"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "Workflow-A",
+      "title": "Native PE (x86/x64) bị Pack / Làm rối & Giải mã từ gốc",
+      "goal": "Triage tĩnh nhanh bằng Python, bóc lớp packer/CFF, giải mã chuỗi/API hash bằng batch IDAPython + angr và kiểm chứng tái lập.",
+      "steps": [
+        "astrix-win-skill-router",
+        "astrix-win-pe-triage",
+        "astrix-win-python-re-offload",
+        "astrix-win-packer-unpacking",
+        "astrix-win-cpu-emulation",
+        "astrix-win-deobfuscation-controlflow",
+        "astrix-win-symbolic-angr",
+        "astrix-win-ida-pro-mcp",
+        "astrix-win-string-config-decoder",
+        "astrix-win-verification-before-completion",
+        "astrix-win-technical-reporting"
+      ]
+    },
+    {
+      "id": "Workflow-B",
+      "title": "Ứng dụng Đa Runtime (.NET / Go / Rust / Python / Electron / Unity)",
+      "goal": "Nhận diện chính xác runtime từ PE header/metadata, dùng công cụ chuyên biệt từng runtime để khôi phục mã nguồn/type và giải mã giao thức.",
+      "steps": [
+        "astrix-win-pe-triage",
+        "astrix-win-dotnet-clr-re",
+        "astrix-win-go-rust-re",
+        "astrix-win-python-electron-re",
+        "astrix-win-unity-il2cpp-win",
+        "astrix-win-crypto-protocol-re",
+        "astrix-win-verification-before-completion",
+        "astrix-win-technical-reporting"
+      ]
+    },
+    {
+      "id": "Workflow-C",
+      "title": "DLL, COM, Kernel Driver (.sys) & So sánh Phiên bản",
+      "goal": "Phân tích giao diện Export/COM/RPC/IOCTL, đối chiếu tài liệu Tier-1 Microsoft và so sánh bản vá bằng Binary Diffing.",
+      "steps": [
+        "astrix-win-pe-triage",
+        "astrix-win-dll-com-internals",
+        "astrix-win-driver-sys-analysis",
+        "astrix-win-verification-methodology",
+        "astrix-win-binary-diffing",
+        "astrix-win-evidence-review",
+        "astrix-win-technical-reporting"
+      ]
+    },
+    {
+      "id": "Workflow-D",
+      "title": "Điều tra Mã độc Windows & Detection Engineering",
+      "goal": "Kết hợp CAPA/FLOSS/Python-Offload, giả lập hoặc quan sát trong VM cô lập, giải trích C2/IOCs defanged và viết luật YARA/Sigma.",
+      "steps": [
+        "astrix-win-pe-triage",
+        "astrix-win-malware-forensics",
+        "astrix-win-python-re-offload",
+        "astrix-win-string-config-decoder",
+        "astrix-win-cpu-emulation",
+        "astrix-win-sysinternals-procmon",
+        "astrix-win-frida-win-trace",
+        "astrix-win-yara-sigma-rules",
+        "astrix-win-evidence-review",
+        "astrix-win-technical-reporting"
+      ]
+    }
+  ]
+}

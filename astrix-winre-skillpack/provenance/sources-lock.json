@@ -1,0 +1,296 @@
+{
+  "pack_name": "astrix-winre-skillpack",
+  "pack_version": "1.2",
+  "locked_at": "2026-12-11T15:39:53Z",
+  "total_repositories": 36,
+  "sources": {
+    "morluto/rea": {
+      "group": "rea-ecosystem",
+      "url": "https://github.com/morluto/rea.git",
+      "local_path": "upstream/rea-ecosystem/rea",
+      "branch": "main",
+      "commit": "a630688",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "JoasASantos/REA-Prompts": {
+      "group": "rea-ecosystem",
+      "url": "https://github.com/JoasASantos/REA-Prompts.git",
+      "local_path": "upstream/rea-ecosystem/REA-Prompts",
+      "branch": "main",
+      "commit": "9756618",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "morluto/awesome-reverse-engineering": {
+      "group": "rea-ecosystem",
+      "url": "https://github.com/morluto/awesome-reverse-engineering.git",
+      "local_path": "upstream/rea-ecosystem/awesome-reverse-engineering",
+      "branch": "main",
+      "commit": "785ac4d",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "zhaoxuya520/reverse-skill": {
+      "group": "skills-packs",
+      "url": "https://github.com/zhaoxuya520/reverse-skill.git",
+      "local_path": "upstream/skills-packs/reverse-skill",
+      "branch": "main",
+      "commit": "b972ad0",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "EncidXVII/claude-reverse-engineering-skill": {
+      "group": "skills-packs",
+      "url": "https://github.com/EncidXVII/claude-reverse-engineering-skill.git",
+      "local_path": "upstream/skills-packs/claude-reverse-engineering-skill",
+      "branch": "main",
+      "commit": "c80130d",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "trailofbits/skills": {
+      "group": "skills-packs",
+      "url": "https://github.com/trailofbits/skills.git",
+      "local_path": "upstream/skills-packs/trailofbits-skills",
+      "branch": "main",
+      "commit": "c8b8821",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "trailofbits/skills-curated": {
+      "group": "skills-packs",
+      "url": "https://github.com/trailofbits/skills-curated.git",
+      "local_path": "upstream/skills-packs/trailofbits-skills-curated",
+      "branch": "main",
+      "commit": "6d05be4",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "juank115/reverse-engineerskill": {
+      "group": "skills-packs",
+      "url": "https://github.com/juank115/reverse-engineerskill.git",
+      "local_path": "upstream/skills-packs/reverse-engineerskill",
+      "branch": "main",
+      "commit": "b5223e4",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "guelfoweb/malware-analysis-static": {
+      "group": "skills-packs",
+      "url": "https://github.com/guelfoweb/malware-analysis-static.git",
+      "local_path": "upstream/skills-packs/malware-analysis-static",
+      "branch": "main",
+      "commit": "6eba45b",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "HexRaysSA/ida-mcp": {
+      "group": "mcp-servers",
+      "url": "https://github.com/HexRaysSA/ida-mcp.git",
+      "local_path": "upstream/mcp-servers/ida-mcp",
+      "branch": "main",
+      "commit": "70c62ef",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "mrexodia/ida-pro-mcp": {
+      "group": "mcp-servers",
+      "url": "https://github.com/mrexodia/ida-pro-mcp.git",
+      "local_path": "upstream/mcp-servers/ida-pro-mcp",
+      "branch": "main",
+      "commit": "127f4da",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "LaurieWired/GhidraMCP": {
+      "group": "mcp-servers",
+      "url": "https://github.com/LaurieWired/GhidraMCP.git",
+      "local_path": "upstream/mcp-servers/GhidraMCP",
+      "branch": "main",
+      "commit": "1e98025",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "bethington/ghidra-mcp": {
+      "group": "mcp-servers",
+      "url": "https://github.com/bethington/ghidra-mcp.git",
+      "local_path": "upstream/mcp-servers/ghidra-mcp",
+      "branch": "dev",
+      "commit": "186afbc",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "duty1g/x64dbg-mcp-server": {
+      "group": "mcp-servers",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server.git",
+      "local_path": "upstream/mcp-servers/x64dbg-mcp-server",
+      "branch": "main",
+      "commit": "cdca5f0",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "Wasdubya/x64dbgMCP": {
+      "group": "mcp-servers",
+      "url": "https://github.com/Wasdubya/x64dbgMCP.git",
+      "local_path": "upstream/mcp-servers/x64dbgMCP",
+      "branch": "main",
+      "commit": "e7474e5",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "JuliusBrussee/caveman": {
+      "group": "token-saving",
+      "url": "https://github.com/JuliusBrussee/caveman.git",
+      "local_path": "upstream/token-saving/caveman",
+      "branch": "main",
+      "commit": "c5fea1e",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "rtk-ai/rtk": {
+      "group": "token-saving",
+      "url": "https://github.com/rtk-ai/rtk.git",
+      "local_path": "upstream/token-saving/rtk",
+      "branch": "develop",
+      "commit": "771733e",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "mksglu/context-mode": {
+      "group": "token-saving",
+      "url": "https://github.com/mksglu/context-mode.git",
+      "local_path": "upstream/token-saving/context-mode",
+      "branch": "main",
+      "commit": "46924fa",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "headroomlabs-ai/headroom": {
+      "group": "token-saving",
+      "url": "https://github.com/headroomlabs-ai/headroom.git",
+      "local_path": "upstream/token-saving/headroom",
+      "branch": "main",
+      "commit": "b3efcc9",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "DietrichGebert/ponytail": {
+      "group": "token-saving",
+      "url": "https://github.com/DietrichGebert/ponytail.git",
+      "local_path": "upstream/token-saving/ponytail",
+      "branch": "main",
+      "commit": "14f133a",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "oraios/serena": {
+      "group": "token-saving",
+      "url": "https://github.com/oraios/serena.git",
+      "local_path": "upstream/token-saving/serena",
+      "branch": "main",
+      "commit": "1ec1a71",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "vagkaratzas/token-saviour": {
+      "group": "token-saving",
+      "url": "https://github.com/vagkaratzas/token-saviour.git",
+      "local_path": "upstream/token-saving/token-saviour",
+      "branch": "main",
+      "commit": "8fe77b7",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "INK-Q/agy-fast": {
+      "group": "token-saving",
+      "url": "https://github.com/INK-Q/agy-fast.git",
+      "local_path": "upstream/token-saving/agy-fast",
+      "branch": "main",
+      "commit": "190a352",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "obra/superpowers": {
+      "group": "agent-discipline",
+      "url": "https://github.com/obra/superpowers.git",
+      "local_path": "upstream/agent-discipline/superpowers",
+      "branch": "main",
+      "commit": "22f0b46",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "anthropics/skills": {
+      "group": "agent-discipline",
+      "url": "https://github.com/anthropics/skills.git",
+      "local_path": "upstream/agent-discipline/anthropic-skills",
+      "branch": "main",
+      "commit": "c82f95b",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "bivex/ILSpy-Mcp": {
+      "group": "dotnet-malware",
+      "url": "https://github.com/bivex/ILSpy-Mcp.git",
+      "local_path": "upstream/dotnet-malware/ILSpy-Mcp",
+      "branch": "main",
+      "commit": "58b01c1",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "soufianetahiri/dnspy-mcp": {
+      "group": "dotnet-malware",
+      "url": "https://github.com/soufianetahiri/dnspy-mcp.git",
+      "local_path": "upstream/dotnet-malware/dnspy-mcp",
+      "branch": "master",
+      "commit": "9deae6d",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "mrphrazer/agentic-malware-analysis": {
+      "group": "dotnet-malware",
+      "url": "https://github.com/mrphrazer/agentic-malware-analysis.git",
+      "local_path": "upstream/dotnet-malware/agentic-malware-analysis",
+      "branch": "main",
+      "commit": "fa1f51b",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "mandiant/capa": {
+      "group": "dotnet-malware",
+      "url": "https://github.com/mandiant/capa.git",
+      "local_path": "upstream/dotnet-malware/capa",
+      "branch": "master",
+      "commit": "4ce4cbd",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "memoryforensics1/windbg-mcp": {
+      "group": "win-debug-engines",
+      "url": "https://github.com/memoryforensics1/windbg-mcp.git",
+      "local_path": "upstream/win-debug-engines/windbg-mcp",
+      "branch": "main",
+      "commit": "4c1d595",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "Akhil-Chaturvedi/Frida-MCP": {
+      "group": "win-debug-engines",
+      "url": "https://github.com/Akhil-Chaturvedi/Frida-MCP.git",
+      "local_path": "upstream/win-debug-engines/Frida-MCP",
+      "branch": "main",
+      "commit": "79fb6b9",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "fosdickio/binary_ninja_mcp": {
+      "group": "win-debug-engines",
+      "url": "https://github.com/fosdickio/binary_ninja_mcp.git",
+      "local_path": "upstream/win-debug-engines/binary_ninja_mcp",
+      "branch": "main",
+      "commit": "8c5134e",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "radareorg/radare2-mcp": {
+      "group": "win-debug-engines",
+      "url": "https://github.com/radareorg/radare2-mcp.git",
+      "local_path": "upstream/win-debug-engines/radare2-mcp",
+      "branch": "main",
+      "commit": "07462fc",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "sjkim1127/Reversecore_MCP": {
+      "group": "python-re",
+      "url": "https://github.com/sjkim1127/Reversecore_MCP.git",
+      "local_path": "upstream/python-re/Reversecore_MCP",
+      "branch": "main",
+      "commit": "e81501a",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "ByteLandTechnology/headless-ghidra": {
+      "group": "python-re",
+      "url": "https://github.com/ByteLandTechnology/headless-ghidra.git",
+      "local_path": "upstream/python-re/headless-ghidra",
+      "branch": "main",
+      "commit": "9beaf6c",
+      "synced_at": "2026-12-11T15:00:33Z"
+    },
+    "sandbornm/angr_mcp": {
+      "group": "python-re",
+      "url": "https://github.com/sandbornm/angr_mcp.git",
+      "local_path": "upstream/python-re/angr_mcp",
+      "branch": "main",
+      "commit": "6c39841",
+      "synced_at": "2026-12-11T15:00:33Z"
+    }
+  }
+}
